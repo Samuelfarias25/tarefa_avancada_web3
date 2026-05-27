@@ -1,0 +1,39 @@
+# Pastas geradas automaticamente pelo Unity que NÃO devem ir para o GitHub
+/[Ll]ibrary/
+/[Ll]ogs/
+/[Tt]emp/
+/[Uu]ser[Ss]ettings/
+
+# Arquivos de configuração e cache locais do Unity
+/[Bb]uild/
+/[Bb]uilds/
+/MemoryCaptures/
+
+# Arquivos de soluções e IDEs gerados automaticamente (VS Code, Visual Studio)
+# Isso remove os arquivos .csproj e .slnx que apareceram no seu comando dir
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.vc.db
+.vscode/
+
+# Arquivos do sistema operacional
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# Arquivos de log do Unity
+sysinfo.txt
+crashlytics
